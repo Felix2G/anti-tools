@@ -1,0 +1,11 @@
+{
+  "anti-tools": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/keepalive.js",
+        "timeout": 5
+      }
+    ]
+  }
+}
