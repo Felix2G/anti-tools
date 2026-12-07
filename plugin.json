@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "anti-tools",
+  "displayName": "Anti Tools",
+  "version": "2.5.0",
+  "description": "Multi-account manager, live dual-bucket quota monitor, interactive MCP App control panel, local AI memory layer, and Telegram/WeChat/Feishu/WeCom/QQ Bot remote control for Antigravity 2.0.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Felix2CN",
+    "url": "https://github.com/Felix2CN"
+  },
+  "license": "MIT",
+  "keywords": [
+    "quota",
+    "multi-account",
+    "mcp-app",
+    "memory",
+    "telegram",
+    "wechat"
+  ],
+  "repository": "https://github.com/Felix2G/anti-tools",
+  "homepage": "https://github.com/Felix2G/anti-tools#readme",
+  "suggestedPrompts": [
+    "打开 Anti Tools 控制面板",
+    "查看所有账号的实时配额并切换账号",
+    "检查 Guardian 守护进程与多渠道机器人状态"
+  ]
+}
