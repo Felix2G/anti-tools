@@ -1,0 +1,11 @@
+{
+  "anti-tools": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./scripts/keepalive.js",
+        "timeout": 5
+      }
+    ]
+  }
+}
