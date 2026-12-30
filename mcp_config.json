@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "anti-tools-memory": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/bootstrap-mcp.js"
+      ],
+      "env": {}
+    }
+  }
+}
